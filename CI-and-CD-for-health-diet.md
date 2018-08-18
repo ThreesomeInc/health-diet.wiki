@@ -22,7 +22,16 @@ Once created this release tag, Jitpack would be trigger automatically to store r
 
 ### Step 2, deploy
 #### Automatical way
+check whether the release you've created shows up here and the build has been finished
+https://jitpack.io/com/github/ThreesomeInc/health-diet
+
+replace the specific release number below to deploy, e.g., your release is v0.1.0
 https://kidneyhealty.com.cn/deploy?release=v0.1.0
+
+or just simply type latest and it will download the latest release to deploy
+https://kidneyhealty.com.cn/deploy?release=latest
+
+wait till it returns the successful response.
 
 #### Manual way
 login to server and run script for deploy right version
