@@ -20,6 +20,7 @@ sudo docker run -d -p 127.0.0.1:8082:8080 -v /opt/HealthDiet/:/opt/HealthDiet/ m
 Current path: /data/health/images/
 * Could git clone the static-data project anywhere and then create softlink from above path.
 * If change path, nginx config should be update as well
+* Remark: not suggest to deploy different set of static for different env. As Wechat MiniApp does not support env specify param, if static change URL, config such as global data need to be change.
 
 ### Deployment service
 * Current deploy path: /data/health_deploy
