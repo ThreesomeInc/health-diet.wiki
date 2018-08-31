@@ -23,5 +23,5 @@ Current path: /data/health/images/
 ### Deployment service
 * Current deploy path: /data/health_deploy
 * When Jar deploy path change, the config should also update in config.yaml
-* Just call start.sh to bring it up, then follow CD procedure to deploy the JAR
+* Just call start.sh to bring it up, then follow [CD base on Jitpack](https://github.com/ThreesomeInc/health-diet/wiki/CI-and-CD-for-health-diet) to deploy the JAR
 
