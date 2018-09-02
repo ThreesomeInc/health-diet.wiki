@@ -5,7 +5,7 @@
 * Jave1.8.0_171
 * Nginx 1.10.3 : Then copy the config after install: /etc/nginx/conf.d/default.conf
 * Docker 18.06.0-ce
-* Docker Registry: docker run -d -p 5000:5000 --restart=always --name registry registry:latest
+* Docker Registry: docker run -d -p 127.0.0.1:5000:5000 --restart=always --name registry registry:latest
 
 
 ## Package deploy
