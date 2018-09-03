@@ -12,7 +12,7 @@
 ### health-diet
 * Jar is deployed in /opt/HealthDiet/, it could be started up with jar by calling start_health_diet.sh and stopped by stop_health_diet.sh
 * Log path /data/weblog/health_diet, could change in logback config
-* The start up script would automatically create equivalent instance to balance the server load
+* The start up script would automatically create equivalent docker instance to balance the server load
 
 ### Static Images
 Current path: /data/health/images/
