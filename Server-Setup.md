@@ -24,3 +24,6 @@ Current path: /data/health/images/
 * Current location: /data/health_deploy
 * When Jar deploy path change, the config should also update in config.yaml, in which one instance is mapping to only but one Jitpack repo
 * Just call start.sh to bring it up, then follow [CD base on Jitpack](https://github.com/ThreesomeInc/health-diet/wiki/CI-and-CD-for-health-diet) to deploy the JAR
+
+## Other odds
+Buy/apply for your domain certificate or renew the free let's encrypt cert once it comes to expire according to the [official](https://letsencrypt.org/getting-started/) or [third party site](https://blog.csdn.net/shasharoman/article/details/80915222) guideline, you can check it out in the nginx configuration for their current locations
