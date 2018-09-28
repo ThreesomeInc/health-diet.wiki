@@ -12,6 +12,7 @@ After each commit, we should check in github readme travis icon, enable it is in
 
 # CD base on Jitpack
 
+## REST way
 ### Step 1. mark release tag in github and ensure the related version stored in JitPack
 * Firstr, mark/update the version in pom.xml and ensure it pass the CI build
 * Then, go Github repo -> release -> "Draft a new release", tag version its better to align with the version in pom.xml, (said v0.1.0) and list the major function/change included in this release
@@ -33,10 +34,18 @@ https://kidneyhealty.com.cn/deploy?release=latest
 
 wait till it returns the successful response.
 
-#### Manual way
+## Manual way
 login to server and run script for deploy right version
 * Go server right path, and wget the package from jitpack. Said "wget https://jitpack.io/com/github/ThreesomeInc/health-diet/v0.1.0/health-diet-v0.1.0.jar"
 * Create softlink to let health-diet.jar point to our health-diet-v0.1.0.jar (as the stop/start script now only reading health-diet.jar)
 * Call the stop/start script to bring up the new Jar
+
+## Reminder
+* For production, its risky to keep the deploy service up. So please ensure to comment out the nginx config for /deploy entry (and restart nginx of course) when move to production. And using manual way to deploy when necessary.
+* Deploy tool would be close source. Binary file is deployed to server and free feel to make use of it. Its easy to change the config for deploy path when move it for different environment.
+
+
+
+
 
 
