@@ -16,9 +16,10 @@
 
 ### Static Images
 Current path: /data/health/images/
+Current repo: https://github.com/ThreesomeInc/static-data
 * Could git clone the static-data project anywhere and then create softlink from above path.
 * If change path, nginx config should be updated and reloaded as well
-* Remark: not suggest to deploy different set of static for different env. As Wechat MiniApp does not support env specify param, if static change URL, config such as global data need to be change. And you could feel free to create as deep as you like sub-folders under the images folder to make them separate clearly, and then add the corresponding prefix to the uri which is absolutely ok, i.e., if your photo is under /data/health/images/foodType/1.jpg, the the uri would be /images/foodType/1.jpg
+* Remark: not suggest to deploy different set of static for different env. As Wechat MiniApp does not support env specify param, if static change URL, config such as global data need to be change. And you could feel free to create as deep as you like sub-folders under the images folder to make them separate clearly, and then add the corresponding prefix to the uri which is absolutely ok, i.e., if your photo is under /data/health/images/foodType/1.jpg, the the uri would be /images/foodType/1.jpg, so is the recipe/food photos which accordingly lies under /data/health/images/recipe and /data/health/images/food with the format of <recipeId>.jpg/<foodId>.jpg 
 
 ### Deployment service
 * Current location: /data/health_deploy
